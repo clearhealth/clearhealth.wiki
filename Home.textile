@@ -1,5 +1,11 @@
-Welcome to the clearhealth wiki!
+h1. Installation Guides - Start Here
+* ClearHealth Community Editions officially supports Ubuntu: [[Ubuntu Installation Steps]]
+* [[Installing ClearHealth 3.0 on CentOS]]
 
-Our intention is to use this space for notes about contributing to the community edition, code style guidelines, migration and installation notes. It is not intended to serve as a replacement for our heavily active user forums or knowledge base.
+h1. User Documentation 
+* [[Feature Tree]]
 
-See http://www.clear-health.com/forum for more information.
+h1. Developer Documentation
+* [[Controller/Action/View]]
+* [[Clinical Notes Tutorial]]
+* [[HL7 Data Integration Handler Example]]
