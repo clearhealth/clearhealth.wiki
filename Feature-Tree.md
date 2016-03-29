@@ -18,6 +18,7 @@
 		                     <li>My References
 		                     <li>Quit</li>
 </ul>
+<ul>
 	
 	               <li>Action
                             <ul><li>Add Vitals
