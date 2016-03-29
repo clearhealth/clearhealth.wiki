@@ -1,6 +1,5 @@
 h1. Installation Guides - Start Here
 * ClearHealth Community Editions officially supports Ubuntu: [[Ubuntu Installation Steps]]
-* [[Installing ClearHealth 3.0 on CentOS]]
 
 h1. User Documentation 
 * [[Feature Tree]]
