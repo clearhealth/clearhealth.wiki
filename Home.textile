@@ -7,4 +7,3 @@ h1. User Documentation
 h1. Developer Documentation
 * [[Controller/Action/View]]
 * [[Clinical Notes Tutorial]]
-* [[HL7 Data Integration Handler Example]]
